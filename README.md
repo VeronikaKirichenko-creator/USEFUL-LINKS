@@ -12,3 +12,5 @@
 10. Назымбекова Айым: https://github.com/Aiym2915/mybash
 11. Слободянюк Ада: https://github.com/just-siow/mysh
 12. Кириченко Вероника: https://github.com/VeronikaKirichenko-creator/my-shell-project.git
+13. Космакова Милана: https://github.com/Milana040407/mysh
+14. Лукьянченко Полина: https://github.com/polinalukyanchenko/Bush
