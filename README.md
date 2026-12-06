@@ -14,3 +14,6 @@
 12. Кириченко Вероника: https://github.com/VeronikaKirichenko-creator/my-shell-project.git
 13. Космакова Милана: https://github.com/Milana040407/mysh
 14. Лукьянченко Полина: https://github.com/polinalukyanchenko/Bush
+15. Бак Данат: https://github.com/manenjoyer/mysh
+16. Булатова Мария: https://github.com/bulatovamariya-ux/mashh
+17. Юн Полина: https://github.com/linaun1/msu-3sem-proj-1-shell
